@@ -1,0 +1,1 @@
+fetch('http://localhost:5000/projects').then(r=>r.json()).then(d=>console.log(d));
